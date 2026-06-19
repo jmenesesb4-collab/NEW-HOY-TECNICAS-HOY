@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+      body{
+    margin: 20px;
+}
+
+table{
+    margin-top: 10px;
+}
+
+            
+    </style>
+</head>
+<body>
+            <h4>Ejercicio con vectores</h4>
+    <table>
+        <tr>
+            <td>Dimension de arreglo</td>
+            <td> <select id="id-selec-dimension"> 
+                <option value="4">4</option>
+                <option value="5">5</option>
+                <option value="6">6</option>
+                <option value="7">7</option>
+                <option value="8">8</option>
+                <option value="9">9</option>
+                <option value="10">10</option>
+                <option value="15">15</option>
+                <option value="20">20</option>
+                <option value="25">25</option>
+                <option value="30">30</option>
+            </select></td>
+        </tr>
+        <tr>
+            <td>Ingrese el valor a buscar </td>
+            <td>
+                <input type="text" id="id-valor-buscado" maxlength="4" size="5">
+            </td>
+        </tr>
+
+    </table>
+
+
+
+
+
+    <table  id="id-tabla-vector-numerico" border="1" cellspacing="1"  cellpadding="1">
+        <thead>
+        <tr>    
+                <th colspan="10" >
+                    Vector numerico de N elemento
+                </th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>0</td>
+                <td>1</td>
+                <td>2</td>
+                <td>3</td>
+                <td>4</td>
+                <td>5</td>
+                <td>6</td>
+                <td>7</td>
+                <td>8</td>
+                <td>9</td>
+            </tr>
+            <tr>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="5">
+                    <button id="id-btn-cargar-vector">Cargar Vector</button>
+                </td>
+                <td colspan="5">
+                    <button id="id-btn-vaciar-vector">Vaciar Vector</button>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="5">
+                    <button id="id-btn-numero-mayor">Numero Mayor</button>
+                </td>
+                <td colspan="5">
+                    <button id="id-btn-numero-menor">Numero Menor</button>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="5">
+                    <button id="id-btn-suma-valores">Suma de valores</button>
+                </td>
+                <td colspan="5">
+                    <button id="id-btn-producto-valores">Producto de valores</button>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="5">
+                    <button id="id-btn-moda">Moda</button>
+                </td>
+                <td colspan="5">
+                    <button id="id-btn-media">Media</button>
+                    <button id="id-btn-mediana">Mediana</button>
+                </td>
+            </tr>
+        </tfoot>
+    </table>
+    <hr>
+
+    <table>
+        <thead >
+            <tr >
+                <th colspan="2"  >Calculo con vectores</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Resultado:</td>
+                <td colspan="2"> <input type="text" id="id-txt-resultado" size="70" readonly> </td>
+            </tr>
+        </tbody>
+    </table>
+    <script type="module" src="js/app2.js"></script>
+</body>
+</html>
